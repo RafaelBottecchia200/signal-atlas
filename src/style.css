@@ -1,0 +1,256 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f3f3f8;
+  color: #1a2037;
+  font:
+    15px/1.45 Inter,
+    Arial,
+    sans-serif;
+}
+header,
+main {
+  padding-inline: max(5vw, 18px);
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  background: #161c30;
+  color: white;
+}
+header b {
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+header i {
+  font-style: normal;
+  color: #9ce6da;
+}
+header span,
+label,
+small {
+  font:
+    600 11px/1.55 ui-monospace,
+    monospace;
+  letter-spacing: 0.04em;
+}
+label {
+  display: block;
+  text-transform: uppercase;
+  color: #5b6177;
+}
+main {
+  max-width: 1480px;
+  margin: auto;
+  padding-block: 32px;
+}
+.intro,
+.drivers span,
+.list button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+h1,
+h2 {
+  margin: 0;
+  letter-spacing: -0.055em;
+}
+h1 {
+  font-size: clamp(38px, 5vw, 64px);
+  line-height: 1.12;
+}
+h2 {
+  font-size: 30px;
+}
+p {
+  color: #596077;
+  margin: 4px 0 12px;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+select,
+input {
+  border: 1px solid #c4c8d8;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fff;
+  color: #1a2037;
+}
+select {
+  display: block;
+  font-size: 14px;
+  margin-top: 4px;
+}
+.stats,
+.panels,
+.reader {
+  display: grid;
+  gap: 14px;
+}
+.stats {
+  grid-template-columns: repeat(3, 1fr);
+  margin: 22px 0 15px;
+}
+.stats section,
+.card,
+.mapcard {
+  border: 1px solid #d6d9e4;
+  border-radius: 14px;
+  background: white;
+  padding: 21px;
+}
+.stats strong {
+  display: block;
+  font-size: 36px;
+  letter-spacing: -2px;
+}
+.stats small,
+small {
+  color: #5b6177;
+}
+.panels {
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+}
+.mapcard {
+  color: white;
+  background: #151d32;
+  border-color: #28334a;
+}
+.mapcard label,
+.mapcard p {
+  color: #bac6dd;
+}
+.atlas {
+  display: block;
+  width: 100%;
+  background: radial-gradient(ellipse at 53% 55%, #25324a, #141c30);
+  border-radius: 8px;
+}
+.legend {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+button {
+  cursor: pointer;
+}
+.legend button {
+  background: transparent;
+  color: white;
+  border: 1px solid #44506a;
+  border-radius: 18px;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+.legend button[aria-pressed="true"] {
+  background: #36415a;
+  border-color: #adc5e5;
+}
+.legend i {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+.drivers button {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #e1e4ef;
+  text-align: left;
+  padding: 12px 0;
+}
+.drivers button i {
+  display: block;
+  height: 5px;
+  border-radius: 8px;
+  margin-top: 6px;
+}
+.drivers small {
+  display: block;
+  margin-top: 16px;
+}
+.evidence {
+  margin-top: 16px;
+}
+.reader {
+  grid-template-columns: minmax(180px, 1fr) 2fr;
+}
+.list {
+  max-height: 185px;
+  overflow: auto;
+}
+.list button {
+  border: 0;
+  border-bottom: 1px solid #d6dae6;
+  width: 100%;
+  padding: 8px;
+  background: white;
+  font-size: 13px;
+}
+.list button[aria-pressed="true"] {
+  background: #e9edf9;
+}
+.reader article {
+  background: #f3f4fa;
+  border-radius: 10px;
+  padding: 16px;
+}
+.reader article strong {
+  color: #78551e;
+  letter-spacing: 2px;
+}
+.reader blockquote {
+  font:
+    23px/1.35 Georgia,
+    serif;
+  margin: 8px 0;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #26796e;
+  outline-offset: 2px;
+}
+@media (max-width: 800px) {
+  .panels {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 580px) {
+  .reader {
+    grid-template-columns: 1fr;
+  }
+  .stats {
+    gap: 5px;
+  }
+  .stats section {
+    padding: 10px;
+  }
+  .stats strong {
+    font-size: 26px;
+  }
+  .stats label,
+  .stats small {
+    font-size: 9px;
+  }
+  .card,
+  .mapcard {
+    padding: 14px;
+  }
+  .list {
+    max-height: 120px;
+  }
+}

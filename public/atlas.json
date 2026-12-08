@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "RV-1001",
+    "date": "2026-01-14",
+    "rating": 1,
+    "text": "Tracking showed no movement for a week. This was my first purchase.",
+    "topic": "Delivery",
+    "x": 0.21394,
+    "y": 0.12348
+  },
+  {
+    "id": "RV-1002",
+    "date": "2026-01-06",
+    "rating": 5,
+    "text": "The courier delivered within the promised window. I bought this as a gift.",
+    "topic": "Packaging",
+    "x": 0.1273,
+    "y": -0.38807
+  },
+  {
+    "id": "RV-1003",
+    "date": "2026-01-08",
+    "rating": 4,
+    "text": "My order arrived just in time for the weekend. This was a repeat order.",
+    "topic": "Delivery",
+    "x": 0.2055,
+    "y": -0.30125
+  },
+  {
+    "id": "RV-1004",
+    "date": "2026-01-01",
+    "rating": 5,
+    "text": "The parcel arrived two days before the estimate. I ordered the standard version.",
+    "topic": "Delivery",
+    "x": 0.22249,
+    "y": -0.24314
+  },
+  {
+    "id": "RV-1005",
+    "date": "2026-01-04",
+    "rating": 4,
+    "text": "Tracking updates followed my package all the way to the door. This was my first purchase.",
+    "topic": "Delivery",
+    "x": 0.33504,
+    "y": -0.10439
+  },
+  {
+    "id": "RV-1006",
+    "date": "2026-01-04",
+    "rating": 5,
+    "text": "The courier delivered within the promised window. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": 0.20451,
+    "y": -0.31127
+  },
+  {
+    "id": "RV-1007",
+    "date": "2026-01-25",
+    "rating": 4,
+    "text": "My order arrived just in time for the weekend. This was a repeat order.",
+    "topic": "Delivery",
+    "x": 0.2055,
+    "y": -0.30125
+  },
+  {
+    "id": "RV-1008",
+    "date": "2026-01-23",
+    "rating": 5,
+    "text": "The parcel arrived two days before the estimate. I bought this as a gift.",
+    "topic": "Delivery",
+    "x": 0.15371,
+    "y": -0.2683
+  },
+  {
+    "id": "RV-1009",
+    "date": "2026-01-19",
+    "rating": 1,
+    "text": "Loose wrapping left the corners exposed. I bought this as a gift.",
+    "topic": "Packaging",
+    "x": -0.28672,
+    "y": 0.03741
+  },
+  {
+    "id": "RV-1010",
+    "date": "2026-01-25",
+    "rating": 5,
+    "text": "The padded box arrived in perfect shape. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.20126,
+    "y": -0.44029
+  },
+  {
+    "id": "RV-1011",
+    "date": "2026-01-12",
+    "rating": 4,
+    "text": "Everything was packed neatly with recyclable paper. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.27312,
+    "y": -0.46737
+  },
+  {
+    "id": "RV-1012",
+    "date": "2026-01-11",
+    "rating": 5,
+    "text": "The sturdy carton protected every item. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.04861,
+    "y": -0.1601
+  },
+  {
+    "id": "RV-1013",
+    "date": "2026-01-20",
+    "rating": 4,
+    "text": "The wrapping kept the corners intact. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": -0.24772,
+    "y": 0.06218
+  },
+  {
+    "id": "RV-1014",
+    "date": "2026-01-04",
+    "rating": 5,
+    "text": "The padded box arrived in perfect shape. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.29644,
+    "y": -0.32684
+  },
+  {
+    "id": "RV-1015",
+    "date": "2026-01-19",
+    "rating": 4,
+    "text": "Everything was packed neatly with recyclable paper. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.27312,
+    "y": -0.46737
+  },
+  {
+    "id": "RV-1016",
+    "date": "2026-01-09",
+    "rating": 5,
+    "text": "The sturdy carton protected every item. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.04861,
+    "y": -0.1601
+  },
+  {
+    "id": "RV-1017",
+    "date": "2026-01-04",
+    "rating": 1,
+    "text": "The material felt thinner than advertised. This was a repeat order.",
+    "topic": "Quality",
+    "x": -0.32241,
+    "y": 0.10285
+  },
+  {
+    "id": "RV-1018",
+    "date": "2026-01-02",
+    "rating": 2,
+    "text": "A seam came apart after washing. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.2784,
+    "y": 0.07342
+  },
+  {
+    "id": "RV-1019",
+    "date": "2026-01-13",
+    "rating": 4,
+    "text": "The stitching looks precise and durable. This was my first purchase.",
+    "topic": "Quality",
+    "x": -0.49041,
+    "y": 0.25534
+  },
+  {
+    "id": "RV-1020",
+    "date": "2026-01-16",
+    "rating": 5,
+    "text": "The finish is smooth and evenly applied. I bought this as a gift.",
+    "topic": "Quality",
+    "x": -0.47849,
+    "y": 0.20063
+  },
+  {
+    "id": "RV-1021",
+    "date": "2026-01-07",
+    "rating": 4,
+    "text": "The material feels solid after several uses. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.4425,
+    "y": 0.23547
+  },
+  {
+    "id": "RV-1022",
+    "date": "2026-01-05",
+    "rating": 5,
+    "text": "The fabric held its shape after washing. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.44764,
+    "y": 0.08983
+  },
+  {
+    "id": "RV-1023",
+    "date": "2026-01-24",
+    "rating": 4,
+    "text": "The stitching looks precise and durable. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.38023,
+    "y": 0.25321
+  },
+  {
+    "id": "RV-1024",
+    "date": "2026-01-25",
+    "rating": 5,
+    "text": "The finish is smooth and evenly applied. This was my first purchase.",
+    "topic": "Quality",
+    "x": -0.46191,
+    "y": 0.20546
+  },
+  {
+    "id": "RV-1025",
+    "date": "2026-01-02",
+    "rating": 1,
+    "text": "I repeated my question to three different agents. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.20572,
+    "y": 0.27037
+  },
+  {
+    "id": "RV-1026",
+    "date": "2026-01-23",
+    "rating": 5,
+    "text": "The agent explained the options clearly. This was my first purchase.",
+    "topic": "Support",
+    "x": 0.35635,
+    "y": 0.22764
+  },
+  {
+    "id": "RV-1027",
+    "date": "2026-01-24",
+    "rating": 4,
+    "text": "The help desk resolved my request in one message. This was a repeat order.",
+    "topic": "Support",
+    "x": 0.4862,
+    "y": 0.11319
+  },
+  {
+    "id": "RV-1028",
+    "date": "2026-01-12",
+    "rating": 5,
+    "text": "The support agent answered my question on the first try. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.39481,
+    "y": 0.50796
+  },
+  {
+    "id": "RV-1029",
+    "date": "2026-01-21",
+    "rating": 4,
+    "text": "Customer service replied within an hour. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.21527,
+    "y": 0.06893
+  },
+  {
+    "id": "RV-1030",
+    "date": "2026-01-19",
+    "rating": 5,
+    "text": "The agent explained the options clearly. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.42585,
+    "y": 0.25946
+  },
+  {
+    "id": "RV-1031",
+    "date": "2026-01-08",
+    "rating": 4,
+    "text": "The help desk resolved my request in one message. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.40502,
+    "y": 0.27524
+  },
+  {
+    "id": "RV-1032",
+    "date": "2026-01-15",
+    "rating": 5,
+    "text": "The support agent answered my question on the first try. This was a repeat order.",
+    "topic": "Support",
+    "x": 0.52709,
+    "y": 0.26399
+  },
+  {
+    "id": "RV-1033",
+    "date": "2026-02-20",
+    "rating": 1,
+    "text": "My package arrived after the event. This was my first purchase.",
+    "topic": "Packaging",
+    "x": 0.1416,
+    "y": -0.32637
+  },
+  {
+    "id": "RV-1034",
+    "date": "2026-02-09",
+    "rating": 2,
+    "text": "Shipping took nine days longer than promised. I ordered the standard version.",
+    "topic": "Delivery",
+    "x": 0.26628,
+    "y": -0.23326
+  },
+  {
+    "id": "RV-1035",
+    "date": "2026-02-01",
+    "rating": 4,
+    "text": "The parcel arrived two days before the estimate. I ordered the standard version.",
+    "topic": "Delivery",
+    "x": 0.2142,
+    "y": -0.23495
+  },
+  {
+    "id": "RV-1036",
+    "date": "2026-02-01",
+    "rating": 5,
+    "text": "Tracking updates followed my package all the way to the door. This was a repeat order.",
+    "topic": "Delivery",
+    "x": 0.39875,
+    "y": -0.16095
+  },
+  {
+    "id": "RV-1037",
+    "date": "2026-02-12",
+    "rating": 4,
+    "text": "The courier delivered within the promised window. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": 0.20399,
+    "y": -0.31148
+  },
+  {
+    "id": "RV-1038",
+    "date": "2026-02-13",
+    "rating": 5,
+    "text": "My order arrived just in time for the weekend. This was my first purchase.",
+    "topic": "Delivery",
+    "x": 0.14708,
+    "y": -0.21177
+  },
+  {
+    "id": "RV-1039",
+    "date": "2026-02-12",
+    "rating": 4,
+    "text": "The parcel arrived two days before the estimate. This was a repeat order.",
+    "topic": "Delivery",
+    "x": 0.22083,
+    "y": -0.4079
+  },
+  {
+    "id": "RV-1040",
+    "date": "2026-02-04",
+    "rating": 5,
+    "text": "Tracking updates followed my package all the way to the door. I ordered the standard version.",
+    "topic": "Delivery",
+    "x": 0.38753,
+    "y": 0.03531
+  },
+  {
+    "id": "RV-1041",
+    "date": "2026-02-20",
+    "rating": 1,
+    "text": "The shipping box was crushed on one side. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.04694,
+    "y": -0.35176
+  },
+  {
+    "id": "RV-1042",
+    "date": "2026-02-14",
+    "rating": 5,
+    "text": "Everything was packed neatly with recyclable paper. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.24544,
+    "y": -0.46601
+  },
+  {
+    "id": "RV-1043",
+    "date": "2026-02-22",
+    "rating": 4,
+    "text": "The sturdy carton protected every item. I bought this as a gift.",
+    "topic": "Packaging",
+    "x": -0.14056,
+    "y": -0.0578
+  },
+  {
+    "id": "RV-1044",
+    "date": "2026-02-04",
+    "rating": 5,
+    "text": "The wrapping kept the corners intact. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": -0.23921,
+    "y": 0.07645
+  },
+  {
+    "id": "RV-1045",
+    "date": "2026-02-06",
+    "rating": 4,
+    "text": "The padded box arrived in perfect shape. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.26998,
+    "y": -0.34962
+  },
+  {
+    "id": "RV-1046",
+    "date": "2026-02-20",
+    "rating": 5,
+    "text": "Everything was packed neatly with recyclable paper. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.1224,
+    "y": -0.4826
+  },
+  {
+    "id": "RV-1047",
+    "date": "2026-02-21",
+    "rating": 4,
+    "text": "The sturdy carton protected every item. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.10685,
+    "y": -0.05731
+  },
+  {
+    "id": "RV-1048",
+    "date": "2026-02-09",
+    "rating": 5,
+    "text": "The wrapping kept the corners intact. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.39766,
+    "y": 0.05647
+  },
+  {
+    "id": "RV-1049",
+    "date": "2026-02-01",
+    "rating": 1,
+    "text": "A seam came apart after washing. I bought this as a gift.",
+    "topic": "Packaging",
+    "x": -0.39006,
+    "y": 0.17691
+  },
+  {
+    "id": "RV-1050",
+    "date": "2026-02-09",
+    "rating": 2,
+    "text": "The surface scratches too easily. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.16171,
+    "y": 0.24476
+  },
+  {
+    "id": "RV-1051",
+    "date": "2026-02-23",
+    "rating": 4,
+    "text": "The finish is smooth and evenly applied. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.33845,
+    "y": 0.26026
+  },
+  {
+    "id": "RV-1052",
+    "date": "2026-02-28",
+    "rating": 5,
+    "text": "The material feels solid after several uses. This was my first purchase.",
+    "topic": "Quality",
+    "x": -0.55064,
+    "y": 0.23195
+  },
+  {
+    "id": "RV-1053",
+    "date": "2026-02-09",
+    "rating": 4,
+    "text": "The fabric held its shape after washing. I bought this as a gift.",
+    "topic": "Quality",
+    "x": -0.55866,
+    "y": 0.20386
+  },
+  {
+    "id": "RV-1054",
+    "date": "2026-02-09",
+    "rating": 5,
+    "text": "The stitching looks precise and durable. This was my first purchase.",
+    "topic": "Quality",
+    "x": -0.47475,
+    "y": 0.25874
+  },
+  {
+    "id": "RV-1055",
+    "date": "2026-02-17",
+    "rating": 4,
+    "text": "The finish is smooth and evenly applied. This was a repeat order.",
+    "topic": "Quality",
+    "x": -0.28241,
+    "y": 0.11027
+  },
+  {
+    "id": "RV-1056",
+    "date": "2026-02-18",
+    "rating": 5,
+    "text": "The material feels solid after several uses. I bought this as a gift.",
+    "topic": "Quality",
+    "x": -0.60445,
+    "y": 0.2272
+  },
+  {
+    "id": "RV-1057",
+    "date": "2026-02-03",
+    "rating": 1,
+    "text": "Support took four days to reply. This was a repeat order.",
+    "topic": "Support",
+    "x": 0.36545,
+    "y": -0.0276
+  },
+  {
+    "id": "RV-1058",
+    "date": "2026-02-16",
+    "rating": 5,
+    "text": "The help desk resolved my request in one message. This was a repeat order.",
+    "topic": "Support",
+    "x": 0.48372,
+    "y": 0.11422
+  },
+  {
+    "id": "RV-1059",
+    "date": "2026-02-13",
+    "rating": 4,
+    "text": "The support agent answered my question on the first try. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.38464,
+    "y": 0.51106
+  },
+  {
+    "id": "RV-1060",
+    "date": "2026-02-10",
+    "rating": 5,
+    "text": "Customer service replied within an hour. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.22788,
+    "y": 0.10445
+  },
+  {
+    "id": "RV-1061",
+    "date": "2026-02-03",
+    "rating": 4,
+    "text": "The agent explained the options clearly. This was a repeat order.",
+    "topic": "Support",
+    "x": 0.33077,
+    "y": 0.04166
+  },
+  {
+    "id": "RV-1062",
+    "date": "2026-02-09",
+    "rating": 5,
+    "text": "The help desk resolved my request in one message. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.51034,
+    "y": 0.32219
+  },
+  {
+    "id": "RV-1063",
+    "date": "2026-02-05",
+    "rating": 4,
+    "text": "The support agent answered my question on the first try. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.49852,
+    "y": 0.49404
+  },
+  {
+    "id": "RV-1064",
+    "date": "2026-02-03",
+    "rating": 5,
+    "text": "Customer service replied within an hour. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.22788,
+    "y": 0.10445
+  },
+  {
+    "id": "RV-1065",
+    "date": "2026-03-13",
+    "rating": 1,
+    "text": "Shipping took nine days longer than promised. This was a repeat order.",
+    "topic": "Delivery",
+    "x": 0.25887,
+    "y": -0.37796
+  },
+  {
+    "id": "RV-1066",
+    "date": "2026-03-15",
+    "rating": 2,
+    "text": "The courier missed the delivery window twice. This was my first purchase.",
+    "topic": "Delivery",
+    "x": 0.22581,
+    "y": -0.33128
+  },
+  {
+    "id": "RV-1067",
+    "date": "2026-03-09",
+    "rating": 1,
+    "text": "Tracking showed no movement for a week. I ordered the standard version.",
+    "topic": "Delivery",
+    "x": 0.31388,
+    "y": 0.12163
+  },
+  {
+    "id": "RV-1068",
+    "date": "2026-03-09",
+    "rating": 2,
+    "text": "My package arrived after the event. This was a repeat order.",
+    "topic": "Packaging",
+    "x": 0.22962,
+    "y": -0.38826
+  },
+  {
+    "id": "RV-1069",
+    "date": "2026-03-08",
+    "rating": 1,
+    "text": "Shipping took nine days longer than promised. This was my first purchase.",
+    "topic": "Delivery",
+    "x": 0.19961,
+    "y": -0.33389
+  },
+  {
+    "id": "RV-1070",
+    "date": "2026-03-23",
+    "rating": 2,
+    "text": "The courier missed the delivery window twice. I ordered the standard version.",
+    "topic": "Delivery",
+    "x": 0.28808,
+    "y": -0.16888
+  },
+  {
+    "id": "RV-1071",
+    "date": "2026-03-18",
+    "rating": 4,
+    "text": "Tracking updates followed my package all the way to the door. I bought this as a gift.",
+    "topic": "Delivery",
+    "x": 0.32367,
+    "y": -0.10792
+  },
+  {
+    "id": "RV-1072",
+    "date": "2026-03-03",
+    "rating": 5,
+    "text": "The courier delivered within the promised window. This was a repeat order.",
+    "topic": "Packaging",
+    "x": 0.19094,
+    "y": -0.40782
+  },
+  {
+    "id": "RV-1073",
+    "date": "2026-03-28",
+    "rating": 1,
+    "text": "The packaging had too little padding. I bought this as a gift.",
+    "topic": "Packaging",
+    "x": -0.19293,
+    "y": -0.21215
+  },
+  {
+    "id": "RV-1074",
+    "date": "2026-03-23",
+    "rating": 5,
+    "text": "The sturdy carton protected every item. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": -0.06222,
+    "y": -0.04212
+  },
+  {
+    "id": "RV-1075",
+    "date": "2026-03-15",
+    "rating": 4,
+    "text": "The wrapping kept the corners intact. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.22557,
+    "y": -0.06578
+  },
+  {
+    "id": "RV-1076",
+    "date": "2026-03-05",
+    "rating": 5,
+    "text": "The padded box arrived in perfect shape. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": -0.23104,
+    "y": -0.27787
+  },
+  {
+    "id": "RV-1077",
+    "date": "2026-03-20",
+    "rating": 4,
+    "text": "Everything was packed neatly with recyclable paper. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.11384,
+    "y": -0.48115
+  },
+  {
+    "id": "RV-1078",
+    "date": "2026-03-17",
+    "rating": 5,
+    "text": "The sturdy carton protected every item. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.12425,
+    "y": -0.06043
+  },
+  {
+    "id": "RV-1079",
+    "date": "2026-03-11",
+    "rating": 4,
+    "text": "The wrapping kept the corners intact. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.22557,
+    "y": -0.06578
+  },
+  {
+    "id": "RV-1080",
+    "date": "2026-03-16",
+    "rating": 5,
+    "text": "The padded box arrived in perfect shape. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": -0.23104,
+    "y": -0.27787
+  },
+  {
+    "id": "RV-1081",
+    "date": "2026-03-01",
+    "rating": 1,
+    "text": "The surface scratches too easily. This was my first purchase.",
+    "topic": "Quality",
+    "x": -0.25965,
+    "y": 0.2389
+  },
+  {
+    "id": "RV-1082",
+    "date": "2026-03-13",
+    "rating": 2,
+    "text": "The finish flaked after the first use. I bought this as a gift.",
+    "topic": "Quality",
+    "x": -0.41968,
+    "y": 0.19718
+  },
+  {
+    "id": "RV-1083",
+    "date": "2026-03-13",
+    "rating": 4,
+    "text": "The material feels solid after several uses. I bought this as a gift.",
+    "topic": "Quality",
+    "x": -0.60164,
+    "y": 0.23679
+  },
+  {
+    "id": "RV-1084",
+    "date": "2026-03-08",
+    "rating": 5,
+    "text": "The fabric held its shape after washing. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.47745,
+    "y": 0.20383
+  },
+  {
+    "id": "RV-1085",
+    "date": "2026-03-06",
+    "rating": 4,
+    "text": "The stitching looks precise and durable. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.36369,
+    "y": 0.25138
+  },
+  {
+    "id": "RV-1086",
+    "date": "2026-03-24",
+    "rating": 5,
+    "text": "The finish is smooth and evenly applied. This was my first purchase.",
+    "topic": "Quality",
+    "x": -0.45829,
+    "y": 0.22236
+  },
+  {
+    "id": "RV-1087",
+    "date": "2026-03-11",
+    "rating": 4,
+    "text": "The material feels solid after several uses. This was a repeat order.",
+    "topic": "Quality",
+    "x": -0.45539,
+    "y": 0.10962
+  },
+  {
+    "id": "RV-1088",
+    "date": "2026-03-01",
+    "rating": 5,
+    "text": "The fabric held its shape after washing. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.47745,
+    "y": 0.20383
+  },
+  {
+    "id": "RV-1089",
+    "date": "2026-03-20",
+    "rating": 1,
+    "text": "The help desk never followed up. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.24384,
+    "y": 0.23078
+  },
+  {
+    "id": "RV-1090",
+    "date": "2026-03-06",
+    "rating": 5,
+    "text": "The support agent answered my question on the first try. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.47201,
+    "y": 0.48065
+  },
+  {
+    "id": "RV-1091",
+    "date": "2026-03-18",
+    "rating": 4,
+    "text": "Customer service replied within an hour. This was my first purchase.",
+    "topic": "Support",
+    "x": 0.32298,
+    "y": 0.05048
+  },
+  {
+    "id": "RV-1092",
+    "date": "2026-03-03",
+    "rating": 5,
+    "text": "The agent explained the options clearly. This was my first purchase.",
+    "topic": "Support",
+    "x": 0.3479,
+    "y": 0.22722
+  },
+  {
+    "id": "RV-1093",
+    "date": "2026-03-04",
+    "rating": 4,
+    "text": "The help desk resolved my request in one message. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.39799,
+    "y": 0.30073
+  },
+  {
+    "id": "RV-1094",
+    "date": "2026-03-18",
+    "rating": 5,
+    "text": "The support agent answered my question on the first try. This was my first purchase.",
+    "topic": "Support",
+    "x": 0.42795,
+    "y": 0.47536
+  },
+  {
+    "id": "RV-1095",
+    "date": "2026-03-21",
+    "rating": 4,
+    "text": "Customer service replied within an hour. This was a repeat order.",
+    "topic": "Support",
+    "x": 0.37855,
+    "y": -0.14095
+  },
+  {
+    "id": "RV-1096",
+    "date": "2026-03-13",
+    "rating": 5,
+    "text": "The agent explained the options clearly. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.42354,
+    "y": 0.29117
+  },
+  {
+    "id": "RV-1097",
+    "date": "2026-04-09",
+    "rating": 1,
+    "text": "The courier missed the delivery window twice. I ordered the standard version.",
+    "topic": "Delivery",
+    "x": 0.2929,
+    "y": -0.21435
+  },
+  {
+    "id": "RV-1098",
+    "date": "2026-04-22",
+    "rating": 2,
+    "text": "Tracking showed no movement for a week. This was my first purchase.",
+    "topic": "Delivery",
+    "x": 0.20669,
+    "y": 0.11068
+  },
+  {
+    "id": "RV-1099",
+    "date": "2026-04-11",
+    "rating": 1,
+    "text": "My package arrived after the event. This was a repeat order.",
+    "topic": "Packaging",
+    "x": 0.22911,
+    "y": -0.38266
+  },
+  {
+    "id": "RV-1100",
+    "date": "2026-04-21",
+    "rating": 2,
+    "text": "Shipping took nine days longer than promised. This was a repeat order.",
+    "topic": "Delivery",
+    "x": 0.26892,
+    "y": -0.37608
+  },
+  {
+    "id": "RV-1101",
+    "date": "2026-04-01",
+    "rating": 1,
+    "text": "The courier missed the delivery window twice. This was my first purchase.",
+    "topic": "Delivery",
+    "x": 0.22787,
+    "y": -0.33294
+  },
+  {
+    "id": "RV-1102",
+    "date": "2026-04-26",
+    "rating": 2,
+    "text": "Tracking showed no movement for a week. I ordered the standard version.",
+    "topic": "Delivery",
+    "x": 0.31107,
+    "y": 0.14551
+  },
+  {
+    "id": "RV-1103",
+    "date": "2026-04-04",
+    "rating": 1,
+    "text": "My package arrived after the event. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": 0.22157,
+    "y": -0.15439
+  },
+  {
+    "id": "RV-1104",
+    "date": "2026-04-01",
+    "rating": 5,
+    "text": "My order arrived just in time for the weekend. I ordered the standard version.",
+    "topic": "Delivery",
+    "x": 0.20754,
+    "y": -0.09892
+  },
+  {
+    "id": "RV-1105",
+    "date": "2026-04-03",
+    "rating": 1,
+    "text": "The carton split along the seam. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": -0.09226,
+    "y": 0.04125
+  },
+  {
+    "id": "RV-1106",
+    "date": "2026-04-18",
+    "rating": 5,
+    "text": "The wrapping kept the corners intact. This was my first purchase.",
+    "topic": "Packaging",
+    "x": -0.39753,
+    "y": 0.04452
+  },
+  {
+    "id": "RV-1107",
+    "date": "2026-04-28",
+    "rating": 4,
+    "text": "The padded box arrived in perfect shape. I ordered the standard version.",
+    "topic": "Packaging",
+    "x": -0.24127,
+    "y": -0.26627
+  },
+  {
+    "id": "RV-1108",
+    "date": "2026-04-14",
+    "rating": 5,
+    "text": "Everything was packed neatly with recyclable paper. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.10745,
+    "y": -0.48753
+  },
+  {
+    "id": "RV-1109",
+    "date": "2026-04-13",
+    "rating": 4,
+    "text": "The sturdy carton protected every item. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.06406,
+    "y": -0.13756
+  },
+  {
+    "id": "RV-1110",
+    "date": "2026-04-08",
+    "rating": 5,
+    "text": "The wrapping kept the corners intact. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.25283,
+    "y": -0.06508
+  },
+  {
+    "id": "RV-1111",
+    "date": "2026-04-05",
+    "rating": 4,
+    "text": "The padded box arrived in perfect shape. This was a repeat order.",
+    "topic": "Packaging",
+    "x": -0.20959,
+    "y": -0.42463
+  },
+  {
+    "id": "RV-1112",
+    "date": "2026-04-09",
+    "rating": 5,
+    "text": "Everything was packed neatly with recyclable paper. I bought this as a gift.",
+    "topic": "Packaging",
+    "x": -0.27587,
+    "y": -0.45184
+  },
+  {
+    "id": "RV-1113",
+    "date": "2026-04-25",
+    "rating": 1,
+    "text": "The finish flaked after the first use. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.25653,
+    "y": 0.26525
+  },
+  {
+    "id": "RV-1114",
+    "date": "2026-04-22",
+    "rating": 2,
+    "text": "The material felt thinner than advertised. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.30575,
+    "y": 0.17556
+  },
+  {
+    "id": "RV-1115",
+    "date": "2026-04-16",
+    "rating": 4,
+    "text": "The fabric held its shape after washing. I ordered the standard version.",
+    "topic": "Quality",
+    "x": -0.47175,
+    "y": 0.21105
+  },
+  {
+    "id": "RV-1116",
+    "date": "2026-04-10",
+    "rating": 5,
+    "text": "The stitching looks precise and durable. I bought this as a gift.",
+    "topic": "Quality",
+    "x": -0.50831,
+    "y": 0.25535
+  },
+  {
+    "id": "RV-1117",
+    "date": "2026-04-16",
+    "rating": 4,
+    "text": "The finish is smooth and evenly applied. I bought this as a gift.",
+    "topic": "Quality",
+    "x": -0.47375,
+    "y": 0.21818
+  },
+  {
+    "id": "RV-1118",
+    "date": "2026-04-10",
+    "rating": 5,
+    "text": "The material feels solid after several uses. This was a repeat order.",
+    "topic": "Quality",
+    "x": -0.47823,
+    "y": 0.10578
+  },
+  {
+    "id": "RV-1119",
+    "date": "2026-04-23",
+    "rating": 4,
+    "text": "The fabric held its shape after washing. I bought this as a gift.",
+    "topic": "Quality",
+    "x": -0.55442,
+    "y": 0.19029
+  },
+  {
+    "id": "RV-1120",
+    "date": "2026-04-16",
+    "rating": 5,
+    "text": "The stitching looks precise and durable. I bought this as a gift.",
+    "topic": "Quality",
+    "x": -0.50831,
+    "y": 0.25535
+  },
+  {
+    "id": "RV-1121",
+    "date": "2026-04-16",
+    "rating": 1,
+    "text": "Customer service left my ticket unanswered. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.35261,
+    "y": 0.06172
+  },
+  {
+    "id": "RV-1122",
+    "date": "2026-04-04",
+    "rating": 5,
+    "text": "Customer service replied within an hour. This was a repeat order.",
+    "topic": "Support",
+    "x": 0.37335,
+    "y": -0.13262
+  },
+  {
+    "id": "RV-1123",
+    "date": "2026-04-19",
+    "rating": 4,
+    "text": "The agent explained the options clearly. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.4436,
+    "y": 0.29836
+  },
+  {
+    "id": "RV-1124",
+    "date": "2026-04-09",
+    "rating": 5,
+    "text": "The help desk resolved my request in one message. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.5094,
+    "y": 0.3061
+  },
+  {
+    "id": "RV-1125",
+    "date": "2026-04-16",
+    "rating": 4,
+    "text": "The support agent answered my question on the first try. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.46452,
+    "y": 0.49197
+  },
+  {
+    "id": "RV-1126",
+    "date": "2026-04-12",
+    "rating": 5,
+    "text": "Customer service replied within an hour. This was my first purchase.",
+    "topic": "Support",
+    "x": 0.32089,
+    "y": 0.0715
+  },
+  {
+    "id": "RV-1127",
+    "date": "2026-04-12",
+    "rating": 4,
+    "text": "The agent explained the options clearly. I ordered the standard version.",
+    "topic": "Support",
+    "x": 0.4436,
+    "y": 0.29836
+  },
+  {
+    "id": "RV-1128",
+    "date": "2026-04-14",
+    "rating": 5,
+    "text": "The help desk resolved my request in one message. I bought this as a gift.",
+    "topic": "Support",
+    "x": 0.4128,
+    "y": 0.29514
+  }
+]
